@@ -1,0 +1,569 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew &amp; Beans | Premium Cafe Experience</title>
+    <meta name="description" content="Brew &amp; Beans is a premium cafe experience with handcrafted coffee, artisanal plates, and a warm atmosphere in the heart of New Delhi.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="container">
+            <div class="topbar-track">
+                <div class="topbar-item"><strong data-en="Roastery Drop" data-hi="Roastery Drop">Single Origin Ethiopia</strong> <span data-en="Now brewing this week" data-hi="Is hafte brew ho raha hai">Now brewing this week</span></div>
+                <div class="topbar-item"><strong data-en="Chef's Pairing" data-hi="Chef Pairing">Hazelnut Cappuccino + Butter Croissant</strong> <span data-en="Most loved combo" data-hi="Sabse pasandida combo">Most loved combo</span></div>
+                <div class="topbar-item"><strong data-en="Private Tables" data-hi="Private Tables">Work, date, or brunch</strong> <span data-en="Reserve in under 30 seconds" data-hi="30 second me reserve karein">Reserve in under 30 seconds</span></div>
+            </div>
+        </div>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-shell">
+                <a class="nav-brand" href="#home" onclick="scrollToSection('home')">
+                    <div class="nav-brand-mark">&#9749;</div>
+                    <div class="nav-brand-text">
+                        <strong>Brew &amp; Beans</strong>
+                        <span data-en="Crafted for slow moments" data-hi="Har sip me sukoon">Crafted for slow moments</span>
+                    </div>
+                </a>
+
+                <nav class="nav-links">
+                    <a class="nav-link active" href="#home" data-section="home" onclick="scrollToSection('home')" data-en="Home" data-hi="Home">Home</a>
+                    <a class="nav-link" href="#about" data-section="about" onclick="scrollToSection('about')" data-en="Story" data-hi="Story">Story</a>
+                    <a class="nav-link" href="#experiences" data-section="experiences" onclick="scrollToSection('experiences')" data-en="Experience" data-hi="Experience">Experience</a>
+                    <a class="nav-link" href="#menu" data-section="menu" onclick="scrollToSection('menu')" data-en="Menu" data-hi="Menu">Menu</a>
+                    <a class="nav-link" href="#gallery" data-section="gallery" onclick="scrollToSection('gallery')" data-en="Gallery" data-hi="Gallery">Gallery</a>
+                    <a class="nav-link" href="#contact" data-section="contact" onclick="scrollToSection('contact')" data-en="Contact" data-hi="Contact">Contact</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <button class="lang-btn" type="button" onclick="toggleLang()">
+                        <span class="lang-label">Hindi</span>
+                    </button>
+                    <button class="theme-btn" type="button" onclick="toggleTheme()" aria-label="Toggle theme">
+                        <span class="theme-icon">🌙</span>
+                        <span class="theme-label">Dark</span>
+                    </button>
+                    <button class="ghost-btn" type="button" onclick="scrollToSection('contact')" data-en="Reserve Now" data-hi="Abhi Reserve Karein">Reserve Now</button>
+                    <button class="hamburger" type="button" id="hamburger" aria-label="Toggle navigation" onclick="toggleMobile()">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
+    <aside class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-links">
+            <a class="mobile-link" href="#home" onclick="scrollToSection('home'); toggleMobile()"><span data-en="Home" data-hi="Home">Home</span><small>01</small></a>
+            <a class="mobile-link" href="#about" onclick="scrollToSection('about'); toggleMobile()"><span data-en="Story" data-hi="Story">Story</span><small>02</small></a>
+            <a class="mobile-link" href="#experiences" onclick="scrollToSection('experiences'); toggleMobile()"><span data-en="Experience" data-hi="Experience">Experience</span><small>03</small></a>
+            <a class="mobile-link" href="#menu" onclick="scrollToSection('menu'); toggleMobile()"><span data-en="Menu" data-hi="Menu">Menu</span><small>04</small></a>
+            <a class="mobile-link" href="#gallery" onclick="scrollToSection('gallery'); toggleMobile()"><span data-en="Gallery" data-hi="Gallery">Gallery</span><small>05</small></a>
+            <a class="mobile-link" href="#contact" onclick="scrollToSection('contact'); toggleMobile()"><span data-en="Contact" data-hi="Contact">Contact</span><small>06</small></a>
+            <button class="lang-btn" type="button" onclick="toggleLang()">
+                <span data-en="Switch to Hindi" data-hi="English me dekhein">Switch to Hindi</span>
+            </button>
+        </div>
+    </aside>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-media">
+                <img src="images/hero.jpg" alt="Brew &amp; Beans premium cafe interior">
+            </div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-shell">
+                <div class="hero-copy reveal">
+                    <div class="eyebrow" data-en="New Delhi's Elevated Coffee House" data-hi="New Delhi ka premium coffee house">New Delhi's Elevated Coffee House</div>
+                    <h1 data-en="Premium coffee, memorable evenings, and a space that feels beautifully alive." data-hi="Premium coffee, khoobsurat evenings, aur ek aisi jagah jo dil me bas jaaye.">Premium coffee, memorable evenings, and a space that feels beautifully alive.</h1>
+                    <p data-en="We turned Brew &amp; Beans into more than a cafe. It is a warm destination for brunch plans, focused work sessions, intimate dates, and handcrafted coffee rituals that feel genuinely special." data-hi="Brew &amp; Beans sirf ek cafe nahi hai. Yeh brunch plans, focused work sessions, intimate dates, aur handcrafted coffee rituals ke liye ek khaas destination hai.">We turned Brew &amp; Beans into more than a cafe. It is a warm destination for brunch plans, focused work sessions, intimate dates, and handcrafted coffee rituals that feel genuinely special.</p>
+                    <div class="hero-actions">
+                        <a class="primary-btn" href="#menu" onclick="scrollToSection('menu')">
+                            <span data-en="Explore Signature Menu" data-hi="Signature menu dekhein">Explore Signature Menu</span>
+                        </a>
+                        <a class="secondary-btn" href="#contact" onclick="scrollToSection('contact')">
+                            <span data-en="Book a Premium Table" data-hi="Premium table book karein">Book a Premium Table</span>
+                        </a>
+                    </div>
+                    <div class="hero-metrics">
+                        <div class="metric-card">
+                            <strong>4.9/5</strong>
+                            <span data-en="Guest satisfaction" data-hi="Guest satisfaction">Guest satisfaction</span>
+                        </div>
+                        <div class="metric-card">
+                            <strong>12</strong>
+                            <span data-en="Signature coffee rituals" data-hi="Signature coffee rituals">Signature coffee rituals</span>
+                        </div>
+                        <div class="metric-card">
+                            <strong>2015</strong>
+                            <span data-en="Since we started pouring" data-hi="Jab se humne shuru kiya">Since we started pouring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-panel reveal-right">
+                    <div class="floating-chip top">
+                        <strong data-en="Live Tonight" data-hi="Aaj raat">Live Tonight</strong>
+                        <span data-en="Jazz Brew Session - 8:30 PM" data-hi="Jazz Brew Session - 8:30 PM">Jazz Brew Session - 8:30 PM</span>
+                    </div>
+
+                    <div class="hero-spotlight">
+                        <div class="spotlight-card">
+                            <div class="spotlight-header">
+                                <div>
+                                    <div class="eyebrow light" data-en="The House Edit" data-hi="House Edit">The House Edit</div>
+                                    <h2 data-en="Curated moments, not just coffee orders." data-hi="Sirf orders nahi, curated moments.">Curated moments, not just coffee orders.</h2>
+                                </div>
+                            </div>
+                            <p data-en="Every table, plate, aroma, and playlist is designed to make the space feel rich, cinematic, and worth revisiting." data-hi="Har table, plate, aroma, aur playlist ko is tarah design kiya gaya hai ki space rich, cinematic aur baar-baar aane layak lage.">Every table, plate, aroma, and playlist is designed to make the space feel rich, cinematic, and worth revisiting.</p>
+
+                            <div class="spotlight-grid">
+                                <div class="spotlight-mini">
+                                    <div class="spotlight-icon">ðŸŒ™</div>
+                                    <div>
+                                        <strong data-en="Golden Hour Seating" data-hi="Golden hour seating">Golden Hour Seating</strong>
+                                        <span data-en="Window-side tables with soft ambient lighting" data-hi="Soft ambient lighting ke saath window-side tables">Window-side tables with soft ambient lighting</span>
+                                    </div>
+                                    <div class="spotlight-badge" data-en="Top Pick" data-hi="Top Pick">Top Pick</div>
+                                </div>
+                                <div class="spotlight-mini">
+                                    <div class="spotlight-icon">&#10024;</div>
+                                    <div>
+                                        <strong data-en="Chef + Barista Pairings" data-hi="Chef + Barista pairings">Chef + Barista Pairings</strong>
+                                        <span data-en="Thoughtful food combinations that elevate each sip" data-hi="Har sip ko elevate karne wale thoughtful combinations">Thoughtful food combinations that elevate each sip</span>
+                                    </div>
+                                    <div class="spotlight-badge" data-en="New" data-hi="New">New</div>
+                                </div>
+                                <div class="spotlight-mini">
+                                    <div class="spotlight-icon">ðŸ’¼</div>
+                                    <div>
+                                        <strong data-en="Workday Comfort" data-hi="Workday comfort">Workday Comfort</strong>
+                                        <span data-en="Quiet corners, charging spots, and fast Wi-Fi" data-hi="Quiet corners, charging spots aur fast Wi-Fi">Quiet corners, charging spots, and fast Wi-Fi</span>
+                                    </div>
+                                    <div class="spotlight-badge" data-en="Daily" data-hi="Daily">Daily</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="floating-chip bottom">
+                        <strong>10K+</strong>
+                        <span data-en="Guests served with heart" data-hi="Dil se serve kiye gaye guests">Guests served with heart</span>
+                    </div>
+                </div>
+            </div>
+
+            <a class="scroll-cue" href="#about" onclick="scrollToSection('about')">
+                <span data-en="Scroll to discover" data-hi="Neeche dekhiye">Scroll to discover</span>
+            </a>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container about-grid">
+                <div class="about-visual reveal-left">
+                    <div class="about-photo-stack">
+                        <div class="about-photo-main">
+                            <img src="images/about.jpg" alt="Brew &amp; Beans lounge seating">
+                        </div>
+                        <div class="about-photo-small">
+                            <img src="images/gallery1.jpg" alt="Curated brunch plate">
+                        </div>
+                        <div class="about-note">
+                            <strong>9+</strong>
+                            <span data-en="Years of thoughtful hospitality and signature brews." data-hi="Sochi-samjhi hospitality aur signature brews ke 9+ saal.">Years of thoughtful hospitality and signature brews.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-copy reveal-right">
+                    <div class="eyebrow light" data-en="Our Story" data-hi="Hamari story">Our Story</div>
+                    <h3 data-en="We refined the entire experience so the brand feels premium from the first glance." data-hi="Humne poore experience ko refine kiya taki brand pehli nazar se premium lage.">We refined the entire experience so the brand feels premium from the first glance.</h3>
+                    <p data-en="Brew &amp; Beans started with one espresso machine and a big ambition: create a neighborhood destination where design, hospitality, and coffee quality feel equally intentional. Today, every bean is sourced with care, every plate is plated beautifully, and every corner is made to hold a mood." data-hi="Brew &amp; Beans ek espresso machine aur ek badi ambition ke saath shuru hua tha: ek aisi jagah banana jahan design, hospitality aur coffee quality tino intentional feel ho. Aaj har bean carefully sourced hai, har plate beautifully plated hai, aur har corner ek mood create karta hai.">Brew &amp; Beans started with one espresso machine and a big ambition: create a neighborhood destination where design, hospitality, and coffee quality feel equally intentional. Today, every bean is sourced with care, every plate is plated beautifully, and every corner is made to hold a mood.</p>
+                    <p data-en="The difference is in the details: ambient layers, signature pairings, premium textures, confident typography, and dynamic interactions that make the website feel alive instead of generic." data-hi="Farq details me hai: ambient layers, signature pairings, premium textures, confident typography, aur dynamic interactions jo website ko generic nahi balki alive banate hain.">The difference is in the details: ambient layers, signature pairings, premium textures, confident typography, and dynamic interactions that make the website feel alive instead of generic.</p>
+
+                    <div class="feature-grid">
+                        <div class="feature-card reveal-scale">
+                            <div class="feature-icon">ðŸŒ¿</div>
+                            <h4 data-en="Ethical Sourcing" data-hi="Ethical sourcing">Ethical Sourcing</h4>
+                            <p data-en="Single origin beans, responsible farms, and flavor-forward roasting." data-hi="Single origin beans, responsible farms aur flavor-forward roasting.">Single origin beans, responsible farms, and flavor-forward roasting.</p>
+                        </div>
+                        <div class="feature-card reveal-scale">
+                            <div class="feature-icon">ðŸ¥</div>
+                            <h4 data-en="Fresh Pairings" data-hi="Fresh pairings">Fresh Pairings</h4>
+                            <p data-en="Every coffee is supported by pastries and plates that actually complement it." data-hi="Har coffee ke saath aisi pastries aur plates jo usko truly complement karti hain.">Every coffee is supported by pastries and plates that actually complement it.</p>
+                        </div>
+                        <div class="feature-card reveal-scale">
+                            <div class="feature-icon">ðŸ›‹ï¸</div>
+                            <h4 data-en="Mood-led Space" data-hi="Mood-led space">Mood-led Space</h4>
+                            <p data-en="For solo mornings, laptop afternoons, and elegant evenings." data-hi="Solo mornings, laptop afternoons aur elegant evenings ke liye.">For solo mornings, laptop afternoons, and elegant evenings.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experiences">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="eyebrow light" data-en="Signature Experiences" data-hi="Signature experiences">Signature Experiences</div>
+                    <h2 data-en="Make the website feel like the cafe already has a vibe before you even visit." data-hi="Website me hi cafe ka vibe mehsoos ho, visit se pehle hi.">Make the website feel like the cafe already has a vibe before you even visit.</h2>
+                    <p data-en="These curated experiences add storytelling, premium positioning, and a reason for visitors to spend more time exploring the brand." data-hi="Yeh curated experiences storytelling, premium positioning aur visitors ko brand explore karne ki wajah dete hain.">These curated experiences add storytelling, premium positioning, and a reason for visitors to spend more time exploring the brand.</p>
+                </div>
+
+                <div class="experience-grid">
+                    <article class="experience-card reveal">
+                        <div class="experience-icon">&#9728;</div>
+                        <h3 data-en="Sunlit Brunch Ritual" data-hi="Sunlit brunch ritual">Sunlit Brunch Ritual</h3>
+                        <p data-en="A slower daytime experience with curated playlists, fresh bakes, avocado plates, and soft coffee-forward pairings." data-hi="Curated playlists, fresh bakes, avocado plates aur soft coffee-forward pairings ke saath ek relaxed daytime experience.">A slower daytime experience with curated playlists, fresh bakes, avocado plates, and soft coffee-forward pairings.</p>
+                        <ul class="experience-points">
+                            <li data-en="Best for friends, dates, and leisurely mornings" data-hi="Friends, dates aur slow mornings ke liye best">Best for friends, dates, and leisurely mornings</li>
+                            <li data-en="Recommended pairing: Flat White + Berry French Toast" data-hi="Recommended pairing: Flat White + Berry French Toast">Recommended pairing: Flat White + Berry French Toast</li>
+                        </ul>
+                    </article>
+
+                    <article class="experience-card reveal" style="transition-delay: 0.1s;">
+                        <div class="experience-icon">ðŸ’»</div>
+                        <h3 data-en="Focused Work Sessions" data-hi="Focused work sessions">Focused Work Sessions</h3>
+                        <p data-en="For creators and professionals who want quiet corners, power points, fast internet, and coffee that keeps the mind clear." data-hi="Creators aur professionals ke liye jo quiet corners, power points, fast internet aur focused coffee chahte hain.">For creators and professionals who want quiet corners, power points, fast internet, and coffee that keeps the mind clear.</p>
+                        <ul class="experience-points">
+                            <li data-en="Premium seating zones with minimal noise" data-hi="Minimal noise ke saath premium seating zones">Premium seating zones with minimal noise</li>
+                            <li data-en="Recommended pairing: Cold Brew + Signature Panini" data-hi="Recommended pairing: Cold Brew + Signature Panini">Recommended pairing: Cold Brew + Signature Panini</li>
+                        </ul>
+                    </article>
+
+                    <article class="experience-card reveal" style="transition-delay: 0.2s;">
+                        <div class="experience-icon">ðŸŒ™</div>
+                        <h3 data-en="After-hours Evenings" data-hi="After-hours evenings">After-hours Evenings</h3>
+                        <p data-en="Warm low-light ambience, luxe dessert plating, and richer drinks built for conversations that deserve more than a quick cafe stop." data-hi="Warm low-light ambience, luxe dessert plating aur richer drinks un baaton ke liye jo quick cafe stop se zyada deserve karti hain.">Warm low-light ambience, luxe dessert plating, and richer drinks built for conversations that deserve more than a quick cafe stop.</p>
+                        <ul class="experience-points">
+                            <li data-en="Ideal for intimate meetings and date nights" data-hi="Intimate meetings aur date nights ke liye ideal">Ideal for intimate meetings and date nights</li>
+                            <li data-en="Recommended pairing: Mocha Noir + Lava Cake" data-hi="Recommended pairing: Mocha Noir + Lava Cake">Recommended pairing: Mocha Noir + Lava Cake</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="eyebrow light" data-en="Signature Menu" data-hi="Signature menu">Signature Menu</div>
+                    <h2 data-en="Smarter menu discovery with search, highlights, and richer item cards." data-hi="Search, highlights aur richer item cards ke saath smarter menu discovery.">Smarter menu discovery with search, highlights, and richer item cards.</h2>
+                    <p data-en="The old menu felt static. Now it is more premium, more informative, and easier to explore based on craving or mood." data-hi="Pehle menu static feel hota tha. Ab yeh zyada premium, informative aur mood ke hisaab se explore karne layak hai.">The old menu felt static. Now it is more premium, more informative, and easier to explore based on craving or mood.</p>
+                </div>
+
+                <div class="menu-toolbar reveal">
+                    <div class="menu-search">
+                        <span>&#8981;</span>
+                        <input id="menuSearch" type="text" placeholder="Search your next favorite coffee or plate..." data-placeholder-en="Search your next favorite coffee or plate..." data-placeholder-hi="Apni next favorite coffee ya plate search karein..." oninput="handleMenuSearch(event)">
+                    </div>
+                    <div class="eyebrow light" id="menuHint" data-en="Explore by category or type any craving" data-hi="Category choose karein ya craving type karein">Explore by category or type any craving</div>
+                </div>
+
+                <div class="menu-tabs reveal">
+                    <button class="menu-tab active" type="button" data-tab="coffee" onclick="switchMenuTab('coffee', this)" data-en="Coffee Rituals" data-hi="Coffee rituals">Coffee Rituals</button>
+                    <button class="menu-tab" type="button" data-tab="food" onclick="switchMenuTab('food', this)" data-en="Brunch Plates" data-hi="Brunch plates">Brunch Plates</button>
+                    <button class="menu-tab" type="button" data-tab="desserts" onclick="switchMenuTab('desserts', this)" data-en="Dessert Theatre" data-hi="Dessert theatre">Dessert Theatre</button>
+                    <button class="menu-tab" type="button" data-tab="beverages" onclick="switchMenuTab('beverages', this)" data-en="Refreshers" data-hi="Refreshers">Refreshers</button>
+                </div>
+
+                <div class="menu-grid" id="menuGrid"></div>
+                <div class="menu-empty" id="menuEmpty" data-en="No item matched your search. Try a different keyword or switch the category." data-hi="Aapki search se koi item match nahi hua. Koi aur keyword try karein ya category change karein.">No item matched your search. Try a different keyword or switch the category.</div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stats-bg"></div>
+            <div class="stats-overlay"></div>
+            <div class="container stats-shell">
+                <div class="section-header reveal">
+                    <div class="eyebrow" data-en="Why It Feels Premium" data-hi="Premium feel kyon aati hai">Why It Feels Premium</div>
+                    <h2 data-en="The numbers now work as proof, not filler." data-hi="Ab numbers filler nahi, proof lagte hain.">The numbers now work as proof, not filler.</h2>
+                    <p data-en="Counters animate on scroll, the section feels more cinematic, and the messaging is framed around confidence and trust." data-hi="Counters scroll par animate hote hain, section zyada cinematic lagta hai, aur messaging confidence aur trust par based hai.">Counters animate on scroll, the section feels more cinematic, and the messaging is framed around confidence and trust.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card reveal">
+                        <div class="experience-icon">&#9749;</div>
+                        <strong class="count-up" data-target="12500" data-suffix="+">0</strong>
+                        <span data-en="Coffee moments served" data-hi="Coffee moments served">Coffee moments served</span>
+                    </div>
+                    <div class="stat-card reveal" style="transition-delay: 0.1s;">
+                        <div class="experience-icon">ðŸ½ï¸</div>
+                        <strong class="count-up" data-target="42" data-suffix="+">0</strong>
+                        <span data-en="Curated menu signatures" data-hi="Curated menu signatures">Curated menu signatures</span>
+                    </div>
+                    <div class="stat-card reveal" style="transition-delay: 0.2s;">
+                        <div class="experience-icon">&#11088;</div>
+                        <strong class="count-up" data-target="4.9" data-decimals="1">0</strong>
+                        <span data-en="Average guest rating" data-hi="Average guest rating">Average guest rating</span>
+                    </div>
+                    <div class="stat-card reveal" style="transition-delay: 0.3s;">
+                        <div class="experience-icon">ðŸŽµ</div>
+                        <strong class="count-up" data-target="86" data-suffix="%">0</strong>
+                        <span data-en="Guests who return for the ambience" data-hi="Ambience ke liye wapas aane wale guests">Guests who return for the ambience</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="eyebrow light" data-en="Visual Storytelling" data-hi="Visual storytelling">Visual Storytelling</div>
+                    <h2 data-en="A gallery that sells atmosphere, not just photos." data-hi="Aisi gallery jo sirf photos nahi, atmosphere bhi sell kare.">A gallery that sells atmosphere, not just photos.</h2>
+                    <p data-en="We strengthened the storytelling with stronger captions, a side narrative panel, and a more editorial layout." data-hi="Stronger captions, side narrative panel aur editorial layout ke saath storytelling ko aur behtar kiya gaya hai.">We strengthened the storytelling with stronger captions, a side narrative panel, and a more editorial layout.</p>
+                </div>
+
+                <div class="gallery-shell">
+                    <div class="gallery-grid reveal">
+                        <div class="gallery-item" onclick="openLightbox('images/hero.jpg')">
+                            <img src="images/hero.jpg" alt="Premium cafe interior">
+                            <div class="gallery-overlay"><strong data-en="The Main Lounge" data-hi="The Main Lounge">The Main Lounge</strong></div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('images/coffee.jpg')">
+                            <img src="images/coffee.jpg" alt="Signature coffee pour">
+                            <div class="gallery-overlay"><strong data-en="Signature Pour" data-hi="Signature Pour">Signature Pour</strong></div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('images/pastries.jpg')">
+                            <img src="images/pastries.jpg" alt="Fresh pastries">
+                            <div class="gallery-overlay"><strong data-en="Freshly Baked" data-hi="Freshly Baked">Freshly Baked</strong></div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('images/about.jpg')">
+                            <img src="images/about.jpg" alt="Warm seating and ambience">
+                            <div class="gallery-overlay"><strong data-en="Warm Seating" data-hi="Warm Seating">Warm Seating</strong></div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('images/gallery1.jpg')">
+                            <img src="images/gallery1.jpg" alt="Brunch table">
+                            <div class="gallery-overlay"><strong data-en="Brunch Scene" data-hi="Brunch Scene">Brunch Scene</strong></div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('images/gallery2.jpg')">
+                            <img src="images/gallery2.jpg" alt="Coffee beans">
+                            <div class="gallery-overlay"><strong data-en="Bean Story" data-hi="Bean Story">Bean Story</strong></div>
+                        </div>
+                    </div>
+
+                    <aside class="gallery-quote reveal-right">
+                        <div class="eyebrow light" data-en="The Mood Board" data-hi="Mood board">The Mood Board</div>
+                        <h3 data-en="Every frame should feel like a premium invitation." data-hi="Har frame ek premium invitation jaisa feel hona chahiye.">Every frame should feel like a premium invitation.</h3>
+                        <p data-en="This panel gives the gallery a richer editorial voice and makes the website feel intentionally designed instead of template-driven." data-hi="Yeh panel gallery ko ek richer editorial voice deta hai aur website ko template-driven ke bajay intentionally designed feel karata hai.">This panel gives the gallery a richer editorial voice and makes the website feel intentionally designed instead of template-driven.</p>
+                        <ul class="gallery-highlights">
+                            <li data-en="Natural textures and warm contrast dominate the visual language" data-hi="Natural textures aur warm contrast visual language ko define karte hain">Natural textures and warm contrast dominate the visual language</li>
+                            <li data-en="Food, coffee, and space are treated as one premium story" data-hi="Food, coffee aur space ko ek hi premium story ki tarah dikhaya gaya hai">Food, coffee, and space are treated as one premium story</li>
+                            <li data-en="Tap any image to open a focused full-view lightbox" data-hi="Kisi bhi image par tap karke focused full-view lightbox dekhein">Tap any image to open a focused full-view lightbox</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="eyebrow light" data-en="Guest Voices" data-hi="Guest voices">Guest Voices</div>
+                    <h2 data-en="Testimonials now feel curated, premium, and easier to trust." data-hi="Testimonials ab curated, premium aur trust-worthy feel karte hain.">Testimonials now feel curated, premium, and easier to trust.</h2>
+                    <p data-en="We upgraded the slider with richer presentation, arrows, stronger spacing, and a more polished narrative tone." data-hi="Slider ko richer presentation, arrows, stronger spacing aur polished narrative tone ke saath upgrade kiya gaya hai.">We upgraded the slider with richer presentation, arrows, stronger spacing, and a more polished narrative tone.</p>
+                </div>
+
+                <div class="testimonial-shell reveal">
+                    <div class="testimonial-panel">
+                        <div class="testimonial-track" id="testimonialTrack"></div>
+                    </div>
+                    <div class="testimonial-controls">
+                        <div class="testimonial-dots" id="testimonialDots"></div>
+                        <div class="testimonial-arrows">
+                            <button class="arrow-btn" type="button" aria-label="Previous testimonial" onclick="changeTestimonial(-1)">&larr;</button>
+                            <button class="arrow-btn" type="button" aria-label="Next testimonial" onclick="changeTestimonial(1)">&rarr;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-stack reveal-left">
+                    <div class="contact-panel">
+                        <div class="eyebrow light" data-en="Visit &amp; Connect" data-hi="Visit aur connect">Visit &amp; Connect</div>
+                        <h3 data-en="The contact area now helps people act, not just read." data-hi="Contact area ab logon ko sirf padhne nahi, action lene me help karta hai.">The contact area now helps people act, not just read.</h3>
+                        <p data-en="We added live open status, clearer information hierarchy, and a more premium reservation block so the section feels practical and high-end at the same time." data-hi="Humne live open status, clearer information hierarchy aur ek zyada premium reservation block add kiya hai taki section practical aur high-end dono lage.">We added live open status, clearer information hierarchy, and a more premium reservation block so the section feels practical and high-end at the same time.</p>
+
+                        <div class="status-strip">
+                            <div class="status-pill" id="openStatusPill">
+                                <span class="status-dot"></span>
+                                <strong id="openStatusLabel">Open Now</strong>
+                            </div>
+                            <div class="status-pill">
+                                <strong id="liveTimeLabel">8:00 AM - 11:00 PM</strong>
+                            </div>
+                        </div>
+
+                        <div class="contact-row" style="margin-top: 12px;">
+                            <div class="contact-info">
+                                <div class="contact-icon">ðŸ“</div>
+                                <div>
+                                    <h4 data-en="Address" data-hi="Address">Address</h4>
+                                    <p data-en="42 Coffee Lane, Connaught Place, New Delhi - 110001" data-hi="42 Coffee Lane, Connaught Place, New Delhi - 110001">42 Coffee Lane, Connaught Place, New Delhi - 110001</p>
+                                </div>
+                            </div>
+                            <div class="contact-info">
+                                <div class="contact-icon">ðŸ“ž</div>
+                                <div>
+                                    <h4 data-en="Phone" data-hi="Phone">Phone</h4>
+                                    <p>+91 98765 43210</p>
+                                </div>
+                            </div>
+                            <div class="contact-info">
+                                <div class="contact-icon">&#9993;</div>
+                                <div>
+                                    <h4 data-en="Email" data-hi="Email">Email</h4>
+                                    <p>hello@brewandbeans.in</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <div>
+                            <strong data-en="Minutes away from your next favorite table." data-hi="Aapki next favorite table bas kuch minutes door hai.">Minutes away from your next favorite table.</strong>
+                            <p data-en="Central, easy to reach, and perfect for meetings, brunches, or evenings out." data-hi="Central, easy to reach aur meetings, brunches ya evenings ke liye perfect.">Central, easy to reach, and perfect for meetings, brunches, or evenings out.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-card reveal-right">
+                    <div class="eyebrow light" data-en="Instant Reservation" data-hi="Instant reservation">Instant Reservation</div>
+                    <h3 data-en="Reserve a table with a live summary beside the form." data-hi="Form ke saath live summary ke sath table reserve karein.">Reserve a table with a live summary beside the form.</h3>
+                    <p data-en="This gives the section more interactivity and reassures people before they submit." data-hi="Isse section me interactivity aati hai aur submit karne se pehle users ko clarity milti hai.">This gives the section more interactivity and reassures people before they submit.</p>
+
+                    <form id="reservationForm" onsubmit="submitForm(event)">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="guestName" data-en="Your Name" data-hi="Aapka naam">Your Name</label>
+                                <input id="guestName" name="guestName" type="text" placeholder="Aarav Sharma" required oninput="updateReservationSummary()">
+                            </div>
+                            <div class="form-group">
+                                <label for="guestPhone" data-en="Phone Number" data-hi="Phone number">Phone Number</label>
+                                <input id="guestPhone" name="guestPhone" type="tel" placeholder="+91 98765 43210" required oninput="updateReservationSummary()">
+                            </div>
+                            <div class="form-group full">
+                                <label for="guestEmail" data-en="Email Address" data-hi="Email address">Email Address</label>
+                                <input id="guestEmail" name="guestEmail" type="email" placeholder="hello@example.com" required oninput="updateReservationSummary()">
+                            </div>
+                            <div class="form-group">
+                                <label for="guestDate" data-en="Date" data-hi="Date">Date</label>
+                                <input id="guestDate" name="guestDate" type="date" required onchange="updateReservationSummary()">
+                            </div>
+                            <div class="form-group">
+                                <label for="guestTime" data-en="Time" data-hi="Time">Time</label>
+                                <input id="guestTime" name="guestTime" type="time" required onchange="updateReservationSummary()">
+                            </div>
+                            <div class="form-group">
+                                <label for="guestCount" data-en="Guests" data-hi="Guests">Guests</label>
+                                <input id="guestCount" name="guestCount" type="number" min="1" max="20" placeholder="2" required oninput="updateReservationSummary()">
+                            </div>
+                            <div class="form-group full">
+                                <label for="guestRequest" data-en="Special Request" data-hi="Special request">Special Request</label>
+                                <textarea id="guestRequest" name="guestRequest" placeholder="Window seat, birthday dessert, quieter corner..." oninput="updateReservationSummary()"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="reservation-summary" style="margin-top: 20px;">
+                            <h4 data-en="Live Reservation Summary" data-hi="Live reservation summary">Live Reservation Summary</h4>
+                            <div class="summary-grid">
+                                <div class="summary-item">
+                                    <span data-en="Guest" data-hi="Guest">Guest</span>
+                                    <strong id="summaryName">Aarav Sharma</strong>
+                                </div>
+                                <div class="summary-item">
+                                    <span data-en="Schedule" data-hi="Schedule">Schedule</span>
+                                    <strong id="summarySchedule">Select date and time</strong>
+                                </div>
+                                <div class="summary-item">
+                                    <span data-en="Party Size" data-hi="Party size">Party Size</span>
+                                    <strong id="summaryGuests">2 guests</strong>
+                                </div>
+                                <div class="summary-item">
+                                    <span data-en="Experience Type" data-hi="Experience type">Experience Type</span>
+                                    <strong id="summaryExperience">Signature Table</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="submit-btn" id="submitBtn" type="submit" style="margin-top: 22px;">
+                            <span id="submitBtnLabel" data-en="Reserve Premium Table" data-hi="Premium table reserve karein">Reserve Premium Table</span>
+                        </button>
+                        <div class="form-feedback" id="formFeedback" data-en="Reservation received. Our team will call you shortly to confirm the table." data-hi="Reservation mil gaya. Hamari team jaldi hi call karke table confirm karegi.">Reservation received. Our team will call you shortly to confirm the table.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span>Brew &amp; Beans</span>
+                    <p data-en="A premium neighborhood cafe where coffee, mood, and hospitality are designed to feel intentional." data-hi="Ek premium neighborhood cafe jahan coffee, mood aur hospitality sab intentional feel karte hain.">A premium neighborhood cafe where coffee, mood, and hospitality are designed to feel intentional.</p>
+                    <p class="footer-meta" data-en="Open daily in the heart of New Delhi." data-hi="New Delhi ke dil me har din khula.">Open daily in the heart of New Delhi.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-en="Navigate" data-hi="Navigate">Navigate</h4>
+                    <div class="footer-links">
+                        <a class="footer-link" href="#home" onclick="scrollToSection('home')" data-en="Home" data-hi="Home">Home</a>
+                        <a class="footer-link" href="#about" onclick="scrollToSection('about')" data-en="Story" data-hi="Story">Story</a>
+                        <a class="footer-link" href="#menu" onclick="scrollToSection('menu')" data-en="Menu" data-hi="Menu">Menu</a>
+                        <a class="footer-link" href="#contact" onclick="scrollToSection('contact')" data-en="Reserve" data-hi="Reserve">Reserve</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-en="Experiences" data-hi="Experiences">Experiences</h4>
+                    <div class="footer-links">
+                        <span class="footer-link" data-en="Sunlit brunch" data-hi="Sunlit brunch">Sunlit brunch</span>
+                        <span class="footer-link" data-en="Focused work sessions" data-hi="Focused work sessions">Focused work sessions</span>
+                        <span class="footer-link" data-en="After-hours evenings" data-hi="After-hours evenings">After-hours evenings</span>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-en="Contact" data-hi="Contact">Contact</h4>
+                    <div class="footer-links">
+                        <span class="footer-link">+91 98765 43210</span>
+                        <span class="footer-link">hello@brewandbeans.in</span>
+                        <span class="footer-link" data-en="42 Coffee Lane, Connaught Place" data-hi="42 Coffee Lane, Connaught Place">42 Coffee Lane, Connaught Place</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-en="&copy; 2026 Brew &amp; Beans. Crafted for slow moments and premium coffee rituals." data-hi="&copy; 2026 Brew &amp; Beans. Slow moments aur premium coffee rituals ke liye crafted.">&copy; 2026 Brew &amp; Beans. Crafted for slow moments and premium coffee rituals.</p>
+                <p data-en="Website upgraded with stronger visuals, richer motion, and dynamic interaction." data-hi="Website ko stronger visuals, richer motion aur dynamic interaction ke saath upgrade kiya gaya hai.">Website upgraded with stronger visuals, richer motion, and dynamic interaction.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-btn" href="https://wa.me/919876543210?text=Hello!%20I%20want%20to%20reserve%20a%20table%20at%20Brew%20%26%20Beans." target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" type="button" onclick="closeLightbox()">&times;</button>
+        <img id="lightboxImage" src="" alt="Gallery view">
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
+
